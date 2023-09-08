@@ -1,0 +1,7 @@
+# Routing
+
+Zoals gezegd in de analysefase gebruik ik SvelteKit als framework voor de Routing. Dit werkt op een filestructuur, wat betekent dat de mappen in de Routing map niet alleen voor de IDE handig zijn, maar ook voor de Routing. Dit betekent dat er geen CRUD functies meer nodig zijn, aangezien SvelteKit dit voor jou doet voor iedere Route. Door gebruik te maken van dynamic Routing hoef ik maar één project Route te maken, waarin vervolgens de nodig content geplaatst word.
+
+# Headless CMS
+
+De content wordt vanuit Prismic aangeleverd via een API en de lokale Slicemachine. Hierin verdeel ik mijn project, zodat ik deze onderdelen (Slices) flexibel kan gebruiken voor de paginaverdeling met binnen Prismic. Ik had nog niet eerder gewerkt met een CMS, waardoor de leercurve best stijl is. Ook heb ik soms foutmeldingen als "could not find a component for slice type", waardoor ik niet alleen de Slice maar de gehele pagina uit Prismic moest verwijderen. Misschien zie ik iets over het hoofd, maar dit leek mij een bugje. Ook kan ik maar weinig externe (goede) bronnen vinden over het gebruik met Prismic, buiten de officiële Prismic bronnen. Ik weet nog niet zo goed wat ik van deze headless cmsen vind, maar misschien als ik me er wat meer in thuis voel er positiever over kan worden.
