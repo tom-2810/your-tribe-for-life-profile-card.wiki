@@ -4,7 +4,7 @@ Voor mijn profile card wil ik een visitekaartje maken die doorloopt naar een por
 
 # SvelteKit
 
-Dit portfolio ga ik opbouwen aan de hand van Svelte componenten en gebruik ik SvelteKit voor framework principes als Routing.
+Dit portfolio ga ik opbouwen aan de hand van Svelte componenten en gebruik ik SvelteKit voor framework principes als Routing. In de zomer heb ik al een beetje gewerkt met SvelteKit en zo een begin van mijn portfolio gemaakt ter oefening. Hierdoor kan ik me wat meer focussen op Prismic.
 
 # Prismic
 
