@@ -9,3 +9,5 @@ Dit portfolio ga ik opbouwen aan de hand van Svelte componenten en gebruik ik Sv
 # Prismic
 
 Om de content te beheren en eenvoudig meerdere project pagina's aan te maken maak ik gebruik van Prismic io. Hiervoor maak ik zogeheten Page Types aan: home, project. En vul ik deze met Slices welke je als componenten/secties van een pagina kunt zien.
+
+![20230915_002829](https://github.com/tom-2810/your-tribe-for-life-profile-card/assets/112861614/2c838480-6257-46c3-8c5a-252e8b5f42e1)
